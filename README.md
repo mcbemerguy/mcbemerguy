@@ -4,7 +4,7 @@ Full-stack developer from Videira/SC, Brazil. Physics background, self-taught pr
 
 For the past 4+ years I've been at an organization with 300+ workstations, where I handle infrastructure but also carved out space to design and ship production software — knowledge management platforms, automation pipelines, internal tools. I collaborate on a fintech SaaS project with a senior dev friend.
 
-## What I work with
+## What I worked with so far
 
 **Backend:** C# / ASP.NET Core, Node.js / TypeScript (Express)
 **Frontend:** React, TypeScript, Vite, Tailwind CSS, MUI
